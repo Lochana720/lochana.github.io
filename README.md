@@ -1,17 +1,36 @@
-# Lochana Chandira — Modern Portfolio
+# Lochana Chandira – Portfolio Website
 
-## Run locally
-1. Extract this ZIP.
-2. Open `index.html` in a browser, or use the VS Code Live Server extension.
-3. Keep the `assets` folder beside `index.html`.
+A modern, responsive personal portfolio website showcasing my skills, projects, and experience as an IT undergraduate and aspiring software developer.
 
-## Before publishing
-- Confirm each GitHub repository URL and project description.
-- Add your real LinkedIn profile URL in `index.html`.
-- If you want a real portrait, replace the LC initials block in the hero with your image.
-- Update the email address if needed.
+## 🌐 Live Portfolio
 
-## Publish with GitHub Pages
-Upload the contents of this folder to the root of your `lochanachandira.github.io` repository, commit, and push. In repository Settings → Pages, select the main branch and root folder if Pages is not already enabled.
+🚀 **[Visit My Portfolio Website](https://lochanachandira.netlify.app/)**
 
-Private repositories are not linked publicly. TransitPulse is labelled as a private repository.
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 5
+
+## ✨ Features
+
+- Modern responsive design
+- Dark and light mode
+- Animated sections
+- Skills showcase
+- Project portfolio
+- Contact section
+- GitHub and LinkedIn links
+
+## 👨‍💻 Developer
+
+**Lochana Chandira**
+
+- GitHub: [Lochana720](https://github.com/Lochana720)
+- LinkedIn: [Lochana Chandira](https://www.linkedin.com/in/lochana-chandira-323139392/)
+- Email: aga.lochana@gmail.com
+
+---
+
+© 2026 Lochana Chandira. All Rights Reserved.
